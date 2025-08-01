@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <!--
+    تعليمات التحديث:
+    1. استبدل "YOUR-DOMAIN-HERE" بالدومين الحقيقي
+    2. مثال: https://lawyer-samer-hamdo.com/
+    3. أو: https://yourusername.github.io/lawyer-website/
+    -->
+    <url>
+        <loc>https://samer-hamdo.netlify.app/</loc>
+        <lastmod>2025-01-08</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+</urlset>
