@@ -95,8 +95,8 @@ Professional website for Lawyer Samer Hamdo, specializing in legal consultations
 
 **المبرمج حمدو حمدو**
 - 🌐 **الموقع**: https://samer-hamdo.netlify.app
-- 📧 **للتواصل**: [LinkedIn Profile]
-- 💼 **GitHub**: [GitHub Profile]
+- 📧 **للتواصل**: [www.linkedin.com/in/hamdo-hamdo]
+
 
 ---
 
