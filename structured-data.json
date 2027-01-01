@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://samer-hamdo.netlify.app/#organization",
+      "name": "مكتب المحامي الأستاذ سامر حمدو",
+      "alternateName": [
+        "سامر حمدو",
+        "محامي سوريا", 
+        "محاميين اعزاز",
+        "نقابة المحاميين",
+        "تجمع المحاميين السوريين"
+      ],
+      "url": "https://samer-hamdo.netlify.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://samer-hamdo.netlify.app/images/logo.png",
+        "caption": "شعار مكتب المحامي سامر حمدو"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": ["+905393449893", "+963998043548"],
+        "contactType": "customer service",
+        "availableLanguage": ["Arabic", "ar"]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "شارع الموبايلات جانب حلويات العيس فرع أول",
+        "addressLocality": "اعزاز",
+        "addressRegion": "حلب", 
+        "addressCountry": "SY"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.5869,
+        "longitude": 37.0461
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "سوريا"
+        },
+        {
+          "@type": "Place", 
+          "name": "اعزاز"
+        },
+        {
+          "@type": "Place",
+          "name": "حلب"
+        },
+        {
+          "@type": "Place",
+          "name": "شمال سوريا"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://samer-hamdo.netlify.app/#person",
+      "name": "سامر حمدو",
+      "jobTitle": "محامي",
+      "description": "محامي متخصص في سوريا مع خبرة 30 عاماً في القانون السوري",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "جامعة حلب - كلية الحقوق"
+      },
+      "memberOf": [
+        {
+          "@type": "Organization",
+          "name": "نقابة المحاميين"
+        },
+        {
+          "@type": "Organization", 
+          "name": "تجمع المحاميين السوريين"
+        }
+      ],
+      "workLocation": {
+        "@type": "Place",
+        "name": "اعزاز، سوريا"
+      },
+      "nationality": "سوري",
+      "worksFor": {
+        "@id": "https://samer-hamdo.netlify.app/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://samer-hamdo.netlify.app/#website",
+      "url": "https://samer-hamdo.netlify.app/",
+      "name": "موقع المحامي سامر حمدو",
+      "description": "موقع المحامي الأستاذ سامر حمدو - محامي متخصص في سوريا واعزاز",
+      "publisher": {
+        "@id": "https://samer-hamdo.netlify.app/#organization"
+      },
+      "inLanguage": "ar",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://samer-hamdo.netlify.app/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://samer-hamdo.netlify.app/#webpage",
+      "url": "https://samer-hamdo.netlify.app/",
+      "name": "سامر حمدو - محامي في سوريا | محاميين اعزاز | نقابة المحاميين",
+      "description": "المحامي الأستاذ سامر حمدو - أفضل محامي في سوريا واعزاز. عضو نقابة المحاميين وتجمع المحاميين السوريين",
+      "isPartOf": {
+        "@id": "https://samer-hamdo.netlify.app/#website"
+      },
+      "about": {
+        "@id": "https://samer-hamdo.netlify.app/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://samer-hamdo.netlify.app/images/logo.png"
+      },
+      "datePublished": "2025-01-01",
+      "dateModified": "2025-01-08"
+    }
+  ]
+}

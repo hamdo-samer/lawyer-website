@@ -724,6 +724,26 @@ section {
     padding-right: 5px;
 }
 
+.footer-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-logo {
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    transition: all 0.3s ease;
+    border: 2px solid var(--gold);
+}
+
+.footer-logo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+}
+
 .social-links {
     display: flex;
     gap: 1.5rem;
@@ -951,6 +971,10 @@ section {
         grid-template-columns: 1fr;
         gap: 2rem;
         text-align: center;
+    }
+
+    .footer-logo {
+        max-width: 150px;
     }
 
     .social-links {

@@ -1,7 +1,7 @@
 {
     "name": "مكتب المحامي الأستاذ سامر حمدو",
     "short_name": "محامي سامر حمدو",
-    "description": "مكتب محاماة متخصص في اعزاز - استشارات قانونية احترافية",
+    "description": "مكتب محاماة متخصص في سوريا - استشارات قانونية احترافية",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#1a0f02",
@@ -11,13 +11,43 @@
     "dir": "rtl",
     "icons": [
         {
-            "src": "images/icon-192.png",
+            "src": "images/logo2.png",
+            "sizes": "16x16",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "images/logo2.png",
+            "sizes": "32x32",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "images/logo2.png",
+            "sizes": "48x48",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "images/logo2.png",
+            "sizes": "64x64",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "images/logo2.png",
+            "sizes": "128x128",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "images/logo2.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any maskable"
         },
         {
-            "src": "images/icon-512.png",
+            "src": "images/logo2.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any maskable"
